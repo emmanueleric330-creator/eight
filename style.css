@@ -1,0 +1,28 @@
+
+
+body{
+    padding: 5pc 30pc;
+    margin: 2pc 2pc;
+    background-color: cornflowerblue ;
+}
+
+.max{
+    display: flex;
+}
+#max{
+    padding: 20px 20PX;
+     background-color: rgba(0, 0, 255, 0.41);
+    color: white;
+}
+
+.last{
+    background-color: white;
+    padding: 0pc 0PX ;
+       
+}
+.but{
+    padding: 18px 7pc;
+    margin: 2pc 1pc;
+    border-radius: 2pc;
+    background-color: rgba(47, 0, 255, 0.734);
+}
